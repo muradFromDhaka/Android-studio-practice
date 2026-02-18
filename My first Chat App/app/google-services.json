@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "915113884004",
+    "firebase_url": "https://chat-app-3240c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "chat-app-3240c",
+    "storage_bucket": "chat-app-3240c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:915113884004:android:580a7aa25a6c58898a2271",
+        "android_client_info": {
+          "package_name": "com.abc.myfirstchatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3tBreli5B9ISQd2LSiH9Em4iE8ZV_lNs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
